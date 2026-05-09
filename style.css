@@ -1,0 +1,285 @@
+/* --- GLOBAL STYLES --- */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #a5ef9d;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Changed from height to min-height to allow scrolling */
+}
+
+.page-container {
+  display: flex;
+  flex-direction: column;
+  flex: 1; /* Pushes footer to the bottom */
+}
+
+/* --- MAIN APP CONTAINER --- */
+.container {
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 1000px;
+  margin: 50px auto; /* Centers the app horizontally */
+}
+
+h1 {
+  text-align: center;
+  font-size: 36px;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+/* --- MENU SECTION --- */
+.menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.menu-item {
+  text-align: center;
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  border: 1px solid #eee;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.menu-item img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.item-info h3 {
+  margin: 15px 0 5px;
+  color: #222;
+}
+
+.item-info p {
+  font-weight: bold;
+  color: #28a745;
+  font-size: 1.2rem;
+}
+
+/* --- BUTTONS --- */
+.add-to-cart {
+  margin-top: 10px;
+  padding: 12px 25px;
+  background-color: #28a745;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.add-to-cart:hover {
+  background-color: #218838;
+}
+
+/* --- CART SECTION --- */
+.cart {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 2px solid #eee;
+  text-align: center;
+}
+
+.cart ul {
+  list-style-type: none;
+  padding: 0;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.cart li {
+  background: #f8f9fa;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+}
+
+#place-order {
+  padding: 15px 35px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+#place-order:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* --- FOOTER OPTIMIZATION --- */
+footer {
+  background-color: #1a1a1a; /* Deep dark for professional contrast */
+  color: #ffffff;
+  padding: 60px 20px 20px;
+  margin-top: auto;
+  border-top: 4px solid #28a745; /* Brand color accent */
+}
+
+.footer-container {
+  display: flex;
+  justify-content: b;
+  max-width: 1100px;
+  margin: 0 auto;
+  gap: 40px;
+  flex-wrap: wrap; /* Allows stacking on mobile */
+}
+
+/* Brand Section */
+.footer-brand {
+  flex: 2; /* Gives your bio more room */
+  min-width: 300px;
+}
+
+.footer-brand h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: #a5ef9d; /* Soft green to match your theme */
+  letter-spacing: 1px;
+}
+
+.footer-brand p {
+  line-height: 1.8;
+  color: #cccccc;
+  font-size: 0.95rem;
+  max-width: 500px;
+}
+
+/* Contact Section */
+.footer-contact {
+  flex: 1;
+  min-width: 250px;
+}
+
+.footer-contact h3 {
+  font-size: 1.3rem;
+  margin-bottom: 25px;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+/* The underline under "Contact Me" */
+.footer-contact h3::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 50px;
+  height: 2px;
+  background-color: #a5ef9d;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease;
+}
+
+.contact-item:hover {
+  transform: translateX(8px); /* Subtle nudge on hover */
+}
+
+.contact-item i {
+  font-size: 1.2rem;
+  color: #a5ef9d;
+  width: 35px; /* Fixed width so text aligns perfectly */
+}
+
+.contact-item a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+.contact-item a:hover {
+  color: #a5ef9d;
+}
+
+/* Footer Bottom Bar */
+.footer-bottom {
+  text-align: center;
+  margin-top: 50px;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+  font-size: 0.85rem;
+  color: #777;
+  letter-spacing: 0.5px;
+}
+
+/* --- MOBILE RESPONSIVENESS --- */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-brand, .footer-contact {
+    flex: 1;
+    min-width: 100%;
+  }
+
+  .footer-brand p {
+    margin: 0 auto;
+  }
+
+  .footer-contact h3::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .contact-item {
+    justify-content: center;
+  }
+}
+
+.contact-item {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contact-item a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.contact-item a:hover {
+  color: #a5ef9d;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #444;
+  font-size: 14px;
+  color: #888;
+}

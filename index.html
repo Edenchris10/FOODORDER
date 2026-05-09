@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Food Order App</title>
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+
+<body>
+
+  <!-- PAGE CONTAINER -->
+  <div class="page-container">
+
+    <!-- MAIN APP -->
+    <div class="container">
+
+      <h1>Food Order App</h1>
+
+      <!-- MENU -->
+      <div class="menu">
+
+        <!-- BURGER -->
+        <div class="menu-item">
+
+          <img src="./assets/burger.jpg" alt="Burger">
+
+          <div class="item-info">
+
+            <h3>Burger</h3>
+
+            <p>$5.99</p>
+
+            <button 
+              class="add-to-cart" 
+              data-name="Burger" 
+              data-price="5.99"
+            >
+              Add to Cart
+            </button>
+
+          </div>
+
+        </div>
+
+        <!-- PIZZA -->
+        <div class="menu-item">
+
+          <img src="./assets/pizza.jpg" alt="Pizza">
+
+          <div class="item-info">
+
+            <h3>Pizza</h3>
+
+            <p>$8.99</p>
+
+            <button 
+              class="add-to-cart" 
+              data-name="Pizza" 
+              data-price="8.99"
+            >
+              Add to Cart
+            </button>
+
+          </div>
+
+        </div>
+
+        <!-- PASTA -->
+        <div class="menu-item">
+
+          <img src="./assets/pasta.jpg" alt="Pasta">
+
+          <div class="item-info">
+
+            <h3>Pasta</h3>
+
+            <p>$7.49</p>
+
+            <button 
+              class="add-to-cart" 
+              data-name="Pasta" 
+              data-price="7.49"
+            >
+              Add to Cart
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- CART -->
+      <div class="cart">
+
+        <h2>Your Cart</h2>
+
+        <ul id="cart-items">
+          <!-- Cart items will appear here -->
+        </ul>
+
+        <p>
+          Total: $
+          <span id="total-price">0.00</span>
+        </p>
+
+        <button id="place-order" disabled>
+          Place Order
+        </button>
+
+      </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+
+      <div class="footer-container">
+
+        <!-- BRAND SECTION -->
+        <div class="footer-brand">
+
+          <h2>Brandon Mbori</h2>
+
+          <p>
+            Turning ideas into powerful digital experiences.
+            Building modern websites, AI solutions, and creative systems
+            that help businesses grow faster online.
+          </p>
+
+        </div>
+
+        <!-- CONTACT SECTION -->
+        <div class="footer-contact">
+
+          <h3>Contact Me</h3>
+
+          <!-- EMAIL -->
+          <div class="contact-item">
+
+            <i class="fas fa-envelope"></i>
+
+            <a href="mailto:mboribrandon@gmail.com">
+              mboribrandon@gmail.com
+            </a>
+
+          </div>
+
+          <!-- WHATSAPP -->
+          <div class="contact-item">
+
+            <i class="fab fa-whatsapp"></i>
+
+            <a href="https://wa.me/241065973019" target="_blank">
+              +241 065973019
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- FOOTER BOTTOM -->
+      <div class="footer-bottom">
+        © 2026 Brandon Mbori | Designed with passion and innovation.
+      </div>
+
+    </footer>
+
+  </div>
+
+  <!-- SCRIPT -->
+  <script src="script.js"></script>
+
+</body>
+</html>
